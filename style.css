@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #f0f0f0;
+}
+
+#game-board {
+    display: grid;
+    grid-template-columns: repeat(5, 120px);
+    gap: 10px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.card {
+    width: 120px;
+    height: 120px;
+    background: #333;
+    cursor: pointer;
+    position: relative;
+    perspective: 1000px;
+}
+
+.card img {
+    width: 100%;
+    display: none;
+}
+
+.card.flipped img {
+    display: block;
+}
+
+#message {
+    font-size: 24px;
+    color: #d63384;
+    margin-top: 20px;
+    animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
